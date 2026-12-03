@@ -2,9 +2,9 @@
 document_id: "university_mechatronics_en:sources"
 series_id: "university_mechatronics_en:_index"
 series_part: 134
-document_version: "1.6.1"
+document_version: "1.6.2"
 created: "2026-11-28"
-updated: "2026-12-01"
+updated: "2026-12-03"
 title: "Sources"
 author: "Stephan Kühn"
 document_type: "Companion page"
@@ -192,3 +192,6 @@ license: "CC BY-NC-SA 4.0 International"
 - [COMSOL 6.3 – About Piezoelectric Materials](https://doc.comsol.com/6.3/doc/com.comsol.help.sme/sme_ug_modeling.05.107.html) · strain-charge form; original reduced model · Last accessed: 2026-11-29 · Lessons: [M28-L01](30-M28-L01.md), [M28-L03](30-M28-L03.md)
 - [Physik Instrumente – Displacement Behavior](https://www.pionline.it/en/expertise/technology/piezo-technology/properties-piezo-actuators/displacement-behavior) · hysteresis section; no vendor values used · Last accessed: 2026-11-29 · Lessons: [M28-L02](30-M28-L02.md)
 - [UC Berkeley – PTIDES: Programming Temporally Integrated Distributed Embedded Systems](https://ptolemy.berkeley.edu/projects/summaries/09/PTIDES.htm) · timing requirements for distributed systems; original simplified calculation · Last accessed: 2026-11-29 · Lessons: [M29-L01](30-M29-L01.md), [M29-L04](30-M29-L04.md), [M29-L05](30-M29-L05.md)
+- [MathWorks – Field-Weakening Control](https://www.mathworks.com/discovery/field-weakening-control.html) · Figs. 1–3: negative d-current, voltage ellipse and current circle; original worked example · Last accessed: 2026-12-03 · Content verified: 2026-12-03 · Lessons: [M14-L01](30-M14-L01.md)
+- [OpenStax – University Physics Volume 2, 8.3 Energy Stored in a Capacitor](https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor) · Eq. 8.10: capacitor energy; original DC-link balance · Last accessed: 2026-12-03 · Content verified: 2026-12-03 · Lessons: [M14-L05](30-M14-L05.md)
+- [IBM Cloud Docs – Understanding high availability](https://cloud.ibm.com/docs/resiliency?topic=resiliency-understanding-ha) · Formula for high availability: uptime and repair time; original redundancy calculation · Last accessed: 2026-12-03 · Content verified: 2026-12-03 · Lessons: [M27-L01](30-M27-L01.md)
